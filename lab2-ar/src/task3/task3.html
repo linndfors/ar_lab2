@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 3: AR Hit Test та Налаштування</title>
+    <link rel="stylesheet" href="/src/task2/style2.css"> 
+    <style>
+        #colorIndicator {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui-container">
+        <button id="toggleControlsBtn">Панель керування</button>
+        <div id="controls" class="hidden">
+            
+            <div class="control-group">
+                <button id="changeColorBtn">Random Color</button>
+                <div id="colorIndicator" style="background-color: #00ffcc;"></div>
+            </div>
+
+            <div class="control-group">
+                <label id="scaleIndicator">Scale: 1.0</label>
+                <input type="range" id="changeSizeSlider" min="0.5" max="2.0" step="0.1" value="1.0">
+            </div>
+
+            <div class="control-group">
+                <label>Material:</label>
+                <select id="materialSelect">
+                    <option value="0">Standard (Plastic)</option>
+                    <option value="1">Transparent (Glass)</option>
+                    <option value="2">Emissive (Neon)</option>
+                </select>
+            </div>
+
+            <button id="toggleRotationBtn">Disable Rotation</button>
+            <button id="toggleScaleAnimationBtn">Disable Pulsation</button>
+
+            <a href="/index.html" id="backBtn" style="color: white; display: block; text-align: center; margin-top: 10px; text-decoration: none;">← Меню</a>
+        </div>
+    </div>
+
+    <script type="module" src="/src/task3/task3.js"></script>
+</body>
+</html>

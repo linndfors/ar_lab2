@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 2: AR Книга (Розширене керування)</title>
+    <link rel="stylesheet" href="/src/task2/style2.css"> 
+</head>
+<body>
+    <div id="ui-container">
+        <button id="toggleControlsBtn">Show Controls</button>
+        <div id="controls" class="hidden">
+            <button id="toggleRotationBtn">Disable Rotation</button>
+            
+            <div class="control-group">
+                <label>Axis:</label>
+                <select id="rotationAxis">
+                    <option value="x">X</option>
+                    <option value="y" selected>Y</option>
+                    <option value="z">Z</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label>Material:</label>
+                <select id="materialSelect">
+                    <option value="original">Original</option>
+                    <option value="gold">Gold Metallic</option>
+                    <option value="silver">Silver</option>
+                    <option value="glass">Magic Glass</option>
+                </select>
+            </div>
+
+            <button id="toggleSceneLightBtn">Scene Light: ON</button>
+            <button id="toggleModelLightBtn">Model Light: ON</button>
+
+            <div class="control-group">
+                <label>Light Type:</label>
+                <select id="modelLightType">
+                    <option value="point">Point</option>
+                    <option value="spot">Spot</option>
+                    <option value="directional">Directional</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label>Intensity:</label>
+                <input type="range" id="modelLightIntensity" min="0" max="20" step="0.5" value="5">
+            </div>
+
+            <div class="control-group">
+                <label>Color:</label>
+                <input type="color" id="modelLightColor" value="#ffffff">
+            </div>
+
+            <a href="/index.html" id="backBtn" style="color: white; display: block; text-align: center; margin-top: 10px; text-decoration: none;">← Return</a>
+        </div>
+    </div>
+
+    <script type="module" src="/src/task2/task2.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 4: AR Модель та Ефекти</title>
+    <link rel="stylesheet" href="/src/task2/style2.css"> 
+</head>
+<body>
+    <div id="ui-container">
+        <button id="toggleControlsBtn">Панель керування</button>
+        <div id="controls" class="hidden">
+            
+            <div class="control-group">
+                <label>Material:</label>
+                <select id="materialSelect">
+                    <option value="realistic">Realistic</option>
+                    <option value="gold">Gold</option>
+                    <option value="chrome">Chrome</option>
+                    <option value="glass">Glass</option>
+                    <option value="glow">Glow</option>
+                </select>
+            </div>
+
+            <hr style="border-color: #444; width: 100%;">
+
+            <button id="toggleLightBtn">Directional Light: ON</button>
+            
+            <div class="control-group">
+                <label>Intensity:</label>
+                <button id="decreaseLightBtn">-</button>
+                <span id="intensityVal">3.0</span>
+                <button id="increaseLightBtn">+</button>
+            </div>
+
+            <div class="control-group">
+                <label>Light Color:</label>
+                <select id="lightColorSelect">
+                    <option value="0xffffff">White</option>
+                    <option value="0xff0000">Red</option>
+                    <option value="0x00ff00">Green</option>
+                    <option value="0x0000ff">Blue</option>
+                </select>
+            </div>
+
+            <hr style="border-color: #444; width: 100%;">
+
+            <button id="toggleJumpBtn">Jump Animation: ON</button>
+            <button id="toggleRotationBtn">Rotation: ON</button>
+
+            <a href="/index.html" id="backBtn" style="color: #00ffcc; display: block; text-align: center; margin-top: 10px; text-decoration: none;">← Меню</a>
+        </div>
+    </div>
+
+    <script type="module" src="/src/task4/task4.js"></script>
+</body>
+</html>

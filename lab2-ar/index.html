@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Лабораторний проект - Головна</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #a8dadc; 
+            font-family: 'Courier New', Courier, monospace; 
+            color: #fff; 
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        h2.student-info {
+            font-size: 1.5em;
+            margin-bottom: 50px;
+            font-weight: normal;
+        }
+
+        .menu-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; 
+            align-items: center;
+        }
+
+        .menu-card {
+            background-color: #333; 
+            color: #fff;
+            padding: 15px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            min-width: 200px; 
+            display: inline-block;
+        }
+
+        .menu-card:hover {
+            background-color: #444; 
+            transform: translateY(-3px); 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AR Lab 2</h1>
+            <h2 class="student-info">Вар. №15 Нагурна Ольга</h2>
+        </header>
+
+        <main class="menu-grid">
+            <a href="./src/task1/task1.html" class="menu-card">Task 1</a>
+            <a href="./src/task2/task2.html" class="menu-card">Task 2</a>
+            <a href="./src/task3/task3.html" class="menu-card">Task 3</a>
+            <a href="./src/task4/task4.html" class="menu-card">Task 4</a>
+        </main>
+    </div>
+</body>
+</html>
